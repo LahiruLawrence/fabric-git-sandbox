@@ -37,3 +37,14 @@ test number 2
 # MARKDOWN ********************
 
 # test number 5
+
+# CELL ********************
+
+test number 5
+
+# METADATA ********************
+
+# META {
+# META   "language": "python",
+# META   "language_group": "synapse_pyspark"
+# META }
