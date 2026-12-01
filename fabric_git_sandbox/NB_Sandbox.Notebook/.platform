@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "NB_Sandbox"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "34f6e4c3-aed5-82c4-4bcd-7aa75b582a93"
+  }
+}
